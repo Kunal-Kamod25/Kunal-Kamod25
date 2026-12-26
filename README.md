@@ -1,56 +1,69 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,100:06b6d4&height=120&section=header&text=Hi%20There!%20👋&fontSize=50&fontColor=ffffff&fontAlignY=65" />
-  <h2>I am Kunal Kamod.</h2>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:06b6d4&height=130&section=header&text=Kunal%20Kamod&fontSize=48&fontColor=ffffff&fontAlignY=65" />
+  <h3>AI/ML Engineer & Scientific Computing Student</h3>
+  <p>Building intelligent systems with Python, deep learning, reinforcement learning, and NLP.</p>
 </div>
 
-### Hey mate, Welcome to my World! <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbzdkNmt0OHQ4NXhmMjV4dThpZTJwODI3bW1wMzJ2aDdjMG1zYWp4ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/l41JUepQ8rqpnI5ZS/giphy.gif" height="22px"/>
+## About Me
 
-```json
-{
-  "name": "Kunal Kamod",
-  "role": "Back-End Developer",
-  "passion": "Building highly scalable and robust web applications.",
-  "current_focus": [
-    "Node.js", 
-    "Express", 
-    "JavaScript", 
-    "MongoDB", 
-    "MySQL", 
-    "AWS"
-  ],
-  "problem_solving": "Actively solving DSA problems in C++ to keep skills sharp! 🚀",
-  "objective": "Gain extensive experience in software engineering and continuously level up."
-}
-```
+I am a developer and Scientific Computing student focused on applying machine learning to real-world problems. My work spans deep reinforcement learning, NLP, deep learning optimization, time-series monitoring, and full-stack software development.
 
-## 📞 Do you want to talk with me?
-<a href="mailto:kunalkamod03@gmail.com" target="_blank"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a> 
-<a href="https://www.linkedin.com/in/kunal-kamod25/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-<a href="https://github.com/kunal-kamod25" target="_blank"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" target="_blank"></a>
+- Developing a CNN + Deep Q-Network agent for a reinforcement-learning puzzle game
+- Building NLP-based resume analysis with skill extraction and candidate-fit scoring
+- Exploring optimizer behavior and deep learning generalization on Fashion-MNIST
+- Strengthening DSA and problem-solving skills through C++ and LeetCode
 
-# 👀 What am I studying/using now?:
-[![My Skills](https://skillicons.dev/icons?i=react,nextjs,javascript,nodejs,express,mongodb,mysql,aws,docker,kubernetes,cpp)](https://skillicons.dev)
-> Back-End Web Development (Node.js/JavaScript) <br>
-> Cloud & Containers (AWS, Docker, Kubernetes) <br>
-> Architecture & Workflow (Microservices, Jira) <br>
-> C++ (LeetCode / DSA) <br>
+## Featured AI/ML Projects
 
-# 🛠️ Tools:
-[![My Skills](https://skillicons.dev/icons?i=vscode,postman,git,github,docker,figma)](https://skillicons.dev) <br>
-<img src="https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white" />
-<img src="https://img.shields.io/badge/Claude-%23F0ECE6.svg?style=for-the-badge&logo=Anthropic&logoColor=black" />
-<img src="https://img.shields.io/badge/Antigravity_AI-%231A73E8.svg?style=for-the-badge&logo=GoogleGemini&logoColor=white" />
-# 📊 GitHub Stats & Visitors
+| Project | Description | Technologies |
+|---|---|---|
+| [Five Or More with AI](https://github.com/Kunal-Kamod25/Five-Or-More-With-AI) | CNN + DQN reinforcement-learning agent for a 9x9 puzzle game, with parallel environments, experience replay, target networks, A* pathfinding, and a 36x faster benchmarked headless simulator. | Python, PyTorch, NumPy, Pygame, Multiprocessing, A* |
+| [Resume Analyzer](https://github.com/Kunal-Kamod25/Resume_Analyzer) | AI-powered resume analyzer for extracting skills, experience, education, certifications, and fit scores against job descriptions. | Python, FastAPI, spaCy, Transformers, NLP, React, Docker |
+| [Deep Learning Optimizers Study](https://github.com/Kunal-Kamod25/Machine-Learning-2026-27) | Comparative benchmark of SGD, Momentum, AdaGrad, RMSProp, Adam, and Nadam using Fashion-MNIST, learning-rate sweeps, and generalization analysis. | Python, PyTorch, Jupyter, Pandas, Matplotlib |
+| [Pharma Monitoring System](https://github.com/Kunal-Kamod25/pharma-monitoring-system) | Real-time industrial sensor monitoring, threshold alerts, role-based access, and time-series visualization for pharma cleanroom conditions. | Python, Streamlit, Pandas, NumPy, SQLite |
+
+## AI/ML Skills
+
+**Core:** Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Deep Q-Networks, CNNs, Model Evaluation, Hyperparameter Tuning
+
+**Libraries:** PyTorch, NumPy, Pandas, Matplotlib, spaCy, Hugging Face Transformers
+
+**Algorithms:** DQN, Experience Replay, Epsilon-Greedy Exploration, SGD, Momentum, AdaGrad, RMSProp, Adam, Nadam, A* Search
+
+**ML Workflow:** Dataset preparation, training pipelines, Jupyter notebooks, experiment tracking, benchmarking, testing, model optimization
+
+## Engineering Skills
+
+**Languages:** Python, C++, JavaScript, TypeScript, C
+
+**Backend & APIs:** FastAPI, Node.js, Express
+
+**Web:** React, Next.js
+
+**Data:** MySQL, MongoDB, SQLite
+
+**Cloud & DevOps:** AWS, Docker, Kubernetes, GitHub Actions
+
+**Tools:** Git, GitHub, VS Code, Postman, Linux
+
+## Currently Exploring
+
+- Reinforcement-learning agents and reward design
+- NLP information extraction and semantic similarity
+- Optimization algorithms and generalization
+- Scalable backend systems and AI model deployment
+- Scientific computing and numerical methods
+
+## Connect
+
+<p>
+  <a href="mailto:kunalkamod03@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/kunal-kamod25/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Kunal-Kamod25"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
+
 <div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=Kunal-Kamod25.Kunal-Kamod25&" alt="Visitors" />
-  <br><br>
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=kunal-kamod25&locale=en&mode=daily&theme=radical&hide_border=true&border_radius=5&order=3" alt="GitHub Streak Stats" />
-</div>
-
-# 💡 Engineering Philosophy
-> *"Bad programmers worry about the code. Good programmers worry about data structures and their relationships."*  
-> — **Linus Torvalds**
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,100:06b6d4&height=120&section=footer" />
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=Kunal-Kamod25&theme=tokyonight&hide_border=true" alt="GitHub Streak Stats" />
+  <br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:06b6d4&height=100&section=footer" />
 </div>
