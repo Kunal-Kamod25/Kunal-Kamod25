@@ -1,16 +1,17 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,100:06b6d4&height=130&section=header&text=Kunal%20Kamod&fontSize=48&fontColor=ffffff&fontAlignY=65" />
   <h3>AI/ML Engineer & Scientific Computing Student</h3>
-  <p>Building intelligent systems with Python, deep learning, reinforcement learning, and NLP.</p>
+  <p>Building intelligent systems with Python, deep learning, reinforcement learning, NLP, and emerging LLM applications.</p>
 </div>
 
 ## About Me
 
-I am a developer and Scientific Computing student focused on applying machine learning to real-world problems. My work spans deep reinforcement learning, NLP, deep learning optimization, time-series monitoring, and full-stack software development.
+I am a developer and Scientific Computing student focused on applying machine learning to real-world problems. My work spans deep reinforcement learning, NLP, deep learning optimization, time-series monitoring, and full-stack software development. I am also familiar with LLM and Retrieval-Augmented Generation (RAG) concepts, and I am learning about Agentic AI.
 
 - Developing a CNN + Deep Q-Network agent for a reinforcement-learning puzzle game
 - Building NLP-based resume analysis with skill extraction and candidate-fit scoring
 - Exploring optimizer behavior and deep learning generalization on Fashion-MNIST
+- Learning how RAG retrieves relevant context to ground LLM-generated responses
 - Strengthening DSA and problem-solving skills through C++ and LeetCode
 
 ## Featured AI/ML Projects
@@ -36,7 +37,7 @@ I am a developer and Scientific Computing student focused on applying machine le
 
 ## AI/ML Skills
 
-**Core:** Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Deep Q-Networks, CNNs, Model Evaluation, Hyperparameter Tuning
+**Core:** Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Deep Q-Networks, CNNs, Model Evaluation, Hyperparameter Tuning
 
 **Libraries:** PyTorch, NumPy, Pandas, Matplotlib, spaCy, Hugging Face Transformers
 
@@ -61,6 +62,8 @@ I am a developer and Scientific Computing student focused on applying machine le
 ## Currently Exploring
 
 - Reinforcement-learning agents and reward design
+- LLM applications and RAG workflows for grounding responses in relevant information
+- Agentic AI concepts, including tool use, planning, and multi-step task workflows
 - NLP information extraction and semantic similarity
 - Optimization algorithms and generalization
 - Scalable backend systems and AI model deployment
