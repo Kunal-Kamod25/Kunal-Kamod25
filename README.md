@@ -22,6 +22,18 @@ I am a developer and Scientific Computing student focused on applying machine le
 | [Deep Learning Optimizers Study](https://github.com/Kunal-Kamod25/Machine-Learning-2026-27) | Comparative benchmark of SGD, Momentum, AdaGrad, RMSProp, Adam, and Nadam using Fashion-MNIST, learning-rate sweeps, and generalization analysis. | Python, PyTorch, Jupyter, Pandas, Matplotlib |
 | [Pharma Monitoring System](https://github.com/Kunal-Kamod25/pharma-monitoring-system) | Real-time industrial sensor monitoring, threshold alerts, role-based access, and time-series visualization for pharma cleanroom conditions. | Python, Streamlit, Pandas, NumPy, SQLite |
 
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,jupyter,numpy,pandas&perline=7" alt="AI and machine learning stack" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,nodejs,express,fastapi&perline=7" alt="Web development stack" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,sqlite,aws,docker,kubernetes,git&perline=7" alt="Data, cloud, and DevOps stack" />
+  <br>
+  <img src="https://skillicons.dev/icons?i=cpp,c,github,vscode,postman,linux&perline=6" alt="Languages and developer tools" />
+</p>
+
 ## AI/ML Skills
 
 **Core:** Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Deep Q-Networks, CNNs, Model Evaluation, Hyperparameter Tuning
