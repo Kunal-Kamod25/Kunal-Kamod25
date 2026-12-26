@@ -4,6 +4,19 @@
   <p>Building intelligent systems with Python, deep learning, reinforcement learning, NLP, and emerging LLM applications.</p>
 </div>
 
+<div align="center">
+
+**Availability: January - June 2027 &nbsp;|&nbsp; Status: Ready to join immediately**
+
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI%2FML-Core%20Skill-FF4B4B?style=for-the-badge&logo=tensorflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Generative%20AI-Core%20Skill-FF4B4B?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-Core%20Skill-FF4B4B?style=for-the-badge&logo=databricks&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-Experience-FF4B4B?style=for-the-badge&logo=huggingface&logoColor=white" />
+</p>
+
 ## About Me
 
 I am a developer and Scientific Computing student focused on applying machine learning to real-world problems. My work spans deep reinforcement learning, NLP, deep learning optimization, time-series monitoring, and full-stack software development. I am also familiar with LLM and Retrieval-Augmented Generation (RAG) concepts, and I am learning about Agentic AI.
@@ -38,6 +51,8 @@ I am a developer and Scientific Computing student focused on applying machine le
 ## AI/ML Skills
 
 **Core:** Machine Learning, Deep Learning, Reinforcement Learning, Natural Language Processing, Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Deep Q-Networks, CNNs, Model Evaluation, Hyperparameter Tuning
+
+**Generative AI:** Prompt Engineering, Context Grounding, RAG Pipelines, Embeddings, Vector Retrieval, Tool-Using Agents
 
 **Libraries:** PyTorch, NumPy, Pandas, Matplotlib, spaCy, Hugging Face Transformers
 
